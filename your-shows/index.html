@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img.jpg">
+    <title>Your Shows</title>
+</head>
+<body>
+<!--header--> 
+<header>
+    <!--navbar--> 
+    <nav class="navbar">
+        <div class="logo">
+            <img src="img.jpg" alt="logo">
+            <h2>Your <span>Shows</span></h2>
+        </div>
+
+        <ul class="links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>   
+
+<section class="forms">
+
+   <div class="forms-section">
+
+        <input type="text" id="searchInput" placeholder="Search for a movie...">
+
+    <select id="ratingFilter">
+        <option value="all">All Ratings</option>
+        <option value="8">8+</option>
+        <option value="9">9+</option>
+    </select>
+
+    <select id="sortMovies">
+        <option value="default">Default</option>
+        <option value="highToLow">Rating: High → Low</option>
+        <option value="lowToHigh">Rating: Low → High</option>
+    </select>
+
+   </div>
+    
+   <div class="task-controls">
+    
+    <button id="showFavorites">Favorites ❤️</button>
+
+    <button id="themeBtn">Dark Mode 🌙</button> 
+
+   </div>
+
+</section>
+    
+    <div id="moviesContainer"></div>
+    
+    
+
+    <script src="main.js"></script>
+</body>
+</html>
