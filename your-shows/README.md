@@ -25,6 +25,14 @@ Your Shows is a movie and TV show browsing application that allows users to expl
 - DOM Manipulation
 - Local Storage
 
+## 📸 Screenshot
+
+![Your Shows Screenshot](screenshot.png)
+
+## 🚀 Live Demo
+
+[View Live Demo](https://wijdane-09.github.io/My-Own-Projects/your-shows/)
+
 ## 🚀 How to Run
 
 1. Clone or download this repository.
